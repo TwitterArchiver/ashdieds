@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127878396848066560"
+      ]
+    },
+    "author_id": "2060627239654629376",
+    "conversation_id": "2127878409065996618",
+    "created_at": "2026-12-01T21:32:01.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T22:32:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127878409065996618"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9Yw3X2mTC8",
+          "end": 72,
+          "expanded_url": "https://x.com/ashdieds/status/2127878409065996618/photo/1",
+          "media_key": "3_2127878396848066560",
+          "start": 49,
+          "url": "https://t.co/9Yw3X2mTC8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127878409065996618",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127878396848066560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "可是。我爸说我只是青春期没适应过来，只是单纯的情绪问题而已。然后我非常无助。一直在反对我压力我。 https://t.co/9Yw3X2mTC8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2298,
+        "media_key": "3_2127878396848066560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYe-IMFbUAA5F9F.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127878396848066560"
+          ]
+        },
+        "author_id": "2060627239654629376",
+        "conversation_id": "2127878409065996618",
+        "created_at": "2026-12-01T21:32:01.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T22:32:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127878409065996618"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Yw3X2mTC8",
+              "end": 72,
+              "expanded_url": "https://x.com/ashdieds/status/2127878409065996618/photo/1",
+              "media_key": "3_2127878396848066560",
+              "start": 49,
+              "url": "https://t.co/9Yw3X2mTC8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127878409065996618",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127878396848066560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可是。我爸说我只是青春期没适应过来，只是单纯的情绪问题而已。然后我非常无助。一直在反对我压力我。 https://t.co/9Yw3X2mTC8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 一切全友好 | 互转互fo欢迎~丨亚文化｜会查成分同类随意",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52纯绿",
+        "most_recent_tweet_id": "2127878409065996618",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 186,
+          "like_count": 1019,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 288
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

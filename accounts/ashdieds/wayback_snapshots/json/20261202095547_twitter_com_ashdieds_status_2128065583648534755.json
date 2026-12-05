@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2128065583648534755",
+    "created_at": "2026-12-02T09:55:47.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:55:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128065583648534755"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "930146041030160385",
+          "start": 3,
+          "username": "lordenoa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128065583648534755",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14332
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127584904422781346",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lordenoa: me esforçando muito pra não ser o primeiro caso de suicídio na minha família"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2128065583648534755",
+        "created_at": "2026-12-02T09:55:47.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:55:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128065583648534755"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "930146041030160385",
+              "start": 3,
+              "username": "lordenoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128065583648534755",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14332
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127584904422781346",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lordenoa: me esforçando muito pra não ser o primeiro caso de suicídio na minha família"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "930146041030160385",
+        "conversation_id": "2127584904422781346",
+        "created_at": "2026-12-01T02:05:44.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:05:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127584904422781346"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127584904422781346",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1322,
+          "impression_count": 508080,
+          "like_count": 50168,
+          "quote_count": 839,
+          "reply_count": 191,
+          "retweet_count": 14332
+        },
+        "reply_settings": "everyone",
+        "text": "me esforçando muito pra não ser o primeiro caso de suicídio na minha família"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊\n🔪 💊| 双相障碍抑焦 | 一切全友好 | 互转互fo欢迎~丨亚文化｜会查成分同类随意\n说话习惯带句号…只是习惯而已呐",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52纯绿",
+        "most_recent_tweet_id": "2128065583648534755",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127881064681177088/BOf5dY8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 198,
+          "like_count": 1054,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 302
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-13T18:51:12.000Z",
+        "description": "Vazio, infeliz e fracassado |\n\nMatemático não praticante |\n\nViver é horrível",
+        "id": "930146041030160385",
+        "is_identity_verified": false,
+        "location": "Belo Horizonte, Brasil",
+        "most_recent_tweet_id": "2127968915632328990",
+        "name": "leonardo",
+        "pinned_tweet_id": "1317841923894317056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/930146041030160385/1651260511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1576941539091251200/9FggnoRy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 119,
+          "like_count": 97442,
+          "listed_count": 0,
+          "media_count": 2675,
+          "tweet_count": 31030
+        },
+        "url": "",
+        "username": "lordenoa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

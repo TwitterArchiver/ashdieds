@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126008325611667952",
+    "created_at": "2026-11-26T17:40:58.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:40:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126008325611667952"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1839319925581819906",
+          "start": 3,
+          "username": "pBftZOgtmp43068"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126008325611667952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 385
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125495955713667412",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pBftZOgtmp43068: 小时候没抓过周，出生时胡乱伸手抓住的第一样东西就是空气。\n缘起性空，带着一身贪嗔痴来到这个世界，只希望有一天能轻飘飘地离开。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126008325611667952",
+        "created_at": "2026-11-26T17:40:58.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126008325611667952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1839319925581819906",
+              "start": 3,
+              "username": "pBftZOgtmp43068"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126008325611667952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 385
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125495955713667412",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pBftZOgtmp43068: 小时候没抓过周，出生时胡乱伸手抓住的第一样东西就是空气。\n缘起性空，带着一身贪嗔痴来到这个世界，只希望有一天能轻飘飘地离开。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839319925581819906",
+        "conversation_id": "2125495955713667412",
+        "created_at": "2026-11-25T07:45:00.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125495955713667412"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125495955713667412",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 184,
+          "impression_count": 52096,
+          "like_count": 3548,
+          "quote_count": 10,
+          "reply_count": 31,
+          "retweet_count": 385
+        },
+        "reply_settings": "everyone",
+        "text": "小时候没抓过周，出生时胡乱伸手抓住的第一样东西就是空气。\n缘起性空，带着一身贪嗔痴来到这个世界，只希望有一天能轻飘飘地离开。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2126008325611667952",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 170,
+          "like_count": 933,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T15:03:50.000Z",
+        "description": "女 搞笑/段子\n\n感谢生命中出现的每一个人，正因为有你们，让我的生活丰富多彩",
+        "id": "1839319925581819906",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125983542824092098",
+        "name": "坏坏你个宝宝",
+        "pinned_tweet_id": "2113231460316664008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839319925581819906/1793545045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109883351561826304/KF9_KfNj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5648,
+          "following_count": 4757,
+          "like_count": 5337,
+          "listed_count": 3,
+          "media_count": 707,
+          "tweet_count": 16546
+        },
+        "url": "",
+        "username": "pBftZOgtmp43068",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

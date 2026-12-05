@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2125267717108474360",
+    "created_at": "2026-11-24T16:38:03.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:38:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125267717108474360"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2112693950062460928",
+          "start": 3,
+          "username": "bLovedmnstr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125267717108474360",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2071
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124719979941744943",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bLovedmnstr: accidentally cut myself while cutting myself"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2125267717108474360",
+        "created_at": "2026-11-24T16:38:03.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:38:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125267717108474360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2112693950062460928",
+              "start": 3,
+              "username": "bLovedmnstr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125267717108474360",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2071
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124719979941744943",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bLovedmnstr: accidentally cut myself while cutting myself"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112693950062460928",
+        "conversation_id": "2124719979941744943",
+        "created_at": "2026-11-23T04:21:33.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:21:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124719979941744943"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124719979941744943",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 225,
+          "impression_count": 63801,
+          "like_count": 11304,
+          "quote_count": 57,
+          "reply_count": 59,
+          "retweet_count": 2071
+        },
+        "reply_settings": "everyone",
+        "text": "accidentally cut myself while cutting myself"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 餐劵欧弟妹你懂的 | 双相 | 求互转互fo欢迎 会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2125267717108474360",
+        "name": "蚀蛊（二代转世",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 153,
+          "like_count": 914,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 243
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T23:56:38.000Z",
+        "description": "︶⋆︶︶⠀˙⋆✮⋆˙⠀⋆︶\n\n ۫   ☆  he/him ⋆˙⟡ bi ࣭   ᘐ \n⋆ ⟡  ࣪ 112lbs/50.8kg ˳  𓏲  ⊹\n\n︶⋆⠀˙⋆✮⋆˙⠀︶︶⋆︶",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "junoss3.straw.page",
+                "end": 23,
+                "expanded_url": "https://junoss3.straw.page",
+                "start": 0,
+                "url": "https://t.co/qmeBKI9SlW"
+              }
+            ]
+          }
+        },
+        "id": "2112693950062460928",
+        "is_identity_verified": false,
+        "location": "Bmi 20",
+        "most_recent_tweet_id": "2124881106692391345",
+        "name": "ˑ 𓈒 𐔌 ᴊᴜɴᴏ ͡꒱ ۫",
+        "pinned_tweet_id": "2124561777354781133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112693950062460928/1795397898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122007089673388032/d3DNguSQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 173,
+          "like_count": 13199,
+          "listed_count": 4,
+          "media_count": 68,
+          "tweet_count": 1144
+        },
+        "url": "https://t.co/qmeBKI9SlW",
+        "username": "bLovedmnstr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

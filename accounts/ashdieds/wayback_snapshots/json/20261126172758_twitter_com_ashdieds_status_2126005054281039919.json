@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126005054281039919",
+    "created_at": "2026-11-26T17:27:58.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:27:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126005054281039919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1982379493638717440",
+          "start": 3,
+          "username": "Se_lena6518"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126005054281039919",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7908
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125668524765110561",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Se_lena6518: 自殺不能解決問題\n但自殺就不用解決問題了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126005054281039919",
+        "created_at": "2026-11-26T17:27:58.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:27:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126005054281039919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1982379493638717440",
+              "start": 3,
+              "username": "Se_lena6518"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126005054281039919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7908
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125668524765110561",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Se_lena6518: 自殺不能解決問題\n但自殺就不用解決問題了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1982379493638717440",
+        "conversation_id": "2125668524765110561",
+        "created_at": "2026-11-25T19:10:43.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125668524765110561"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125668524765110561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1486,
+          "impression_count": 379533,
+          "like_count": 35290,
+          "quote_count": 188,
+          "reply_count": 89,
+          "retweet_count": 7908
+        },
+        "reply_settings": "everyone",
+        "text": "自殺不能解決問題\n但自殺就不用解決問題了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2126005054281039919",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 167,
+          "like_count": 916,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 250
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-26T09:32:22.000Z",
+        "description": "🔪🎨🎮🎧🪦\n人生は無意味だ\n我也想磕藥",
+        "id": "1982379493638717440",
+        "is_identity_verified": false,
+        "location": "幻覺裡",
+        "most_recent_tweet_id": "2125704778940616723",
+        "name": "✎土星🪐༊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1982379493638717440/1794867863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1982388826552045568/MDwBifdP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 13,
+          "like_count": 75,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 68
+        },
+        "url": "",
+        "username": "Se_lena6518",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

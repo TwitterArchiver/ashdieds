@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2127480855027384525",
+    "created_at": "2026-11-30T19:12:17.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:12:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127480855027384525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1991711672684421121",
+          "start": 3,
+          "username": "pearl0812lucky"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127480855027384525",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 278
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127364897420013852",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pearl0812lucky: 对不起呀 没能实现你小时候生日许的愿望 不能在你哭泣时帮你擦去眼泪没法在你委屈时替你讨回公道没法在你失眠时轻轻拍着你的后背 没法在你孤独时做你唯一的依靠 你会恨我吗 会怪我现在才长大吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2127480855027384525",
+        "created_at": "2026-11-30T19:12:17.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:12:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127480855027384525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1991711672684421121",
+              "start": 3,
+              "username": "pearl0812lucky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127480855027384525",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 278
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127364897420013852",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pearl0812lucky: 对不起呀 没能实现你小时候生日许的愿望 不能在你哭泣时帮你擦去眼泪没法在你委屈时替你讨回公道没法在你失眠时轻轻拍着你的后背 没法在你孤独时做你唯一的依靠 你会恨我吗 会怪我现在才长大吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2127364897420013852",
+        "created_at": "2026-11-30T11:31:30.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:31:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127364897420013852"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127364897420013852",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 65327,
+          "like_count": 2712,
+          "quote_count": 15,
+          "reply_count": 17,
+          "retweet_count": 278
+        },
+        "reply_settings": "everyone",
+        "text": "对不起呀 没能实现你小时候生日许的愿望 不能在你哭泣时帮你擦去眼泪没法在你委屈时替你讨回公道没法在你失眠时轻轻拍着你的后背 没法在你孤独时做你唯一的依靠 你会恨我吗 会怪我现在才长大吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 全友好 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2127480855027384525",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168,
+          "following_count": 175,
+          "like_count": 947,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 266
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2127364897420013852",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20660,
+          "following_count": 81,
+          "like_count": 9736,
+          "listed_count": 20,
+          "media_count": 209,
+          "tweet_count": 2535
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

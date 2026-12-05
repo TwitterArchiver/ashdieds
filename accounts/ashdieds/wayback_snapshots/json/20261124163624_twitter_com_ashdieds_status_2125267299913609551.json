@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125267198243680256",
+        "3_2125267230292328452",
+        "3_2125267259874754562"
+      ]
+    },
+    "author_id": "2060627239654629376",
+    "conversation_id": "2125267299913609551",
+    "created_at": "2026-11-24T16:36:24.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:36:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125267299913609551"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/X9IU9bPpSO",
+          "end": 107,
+          "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/1",
+          "media_key": "3_2125267198243680256",
+          "start": 84,
+          "url": "https://t.co/X9IU9bPpSO"
+        },
+        {
+          "display_url": "pic.x.com/X9IU9bPpSO",
+          "end": 107,
+          "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/2",
+          "media_key": "3_2125267230292328452",
+          "start": 84,
+          "url": "https://t.co/X9IU9bPpSO"
+        },
+        {
+          "display_url": "pic.x.com/X9IU9bPpSO",
+          "end": 107,
+          "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/3",
+          "media_key": "3_2125267259874754562",
+          "start": 84,
+          "url": "https://t.co/X9IU9bPpSO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125267299913609551",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125267198243680256"
+      },
+      {
+        "media_key": "3_2125267230292328452"
+      },
+      {
+        "media_key": "3_2125267259874754562"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "=蚀蛊\n巨蟹intj | 自伤💊 | 双相 | 不稳定体\n求互fo互转交友 她非常萌。\n曾混迹各种圈子必有同好话题\n我很温良可爱私信开放欢迎随时骚扰\n晚上在线\n🚪52 https://t.co/X9IU9bPpSO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125267198243680256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX53QbQasAAJ4Kn.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125267230292328452",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX53SSpaQAQnyG4.jpg",
+        "width": 1536
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125267259874754562",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX53UA2aQAIm0It.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125267198243680256",
+            "3_2125267230292328452",
+            "3_2125267259874754562"
+          ]
+        },
+        "author_id": "2060627239654629376",
+        "conversation_id": "2125267299913609551",
+        "created_at": "2026-11-24T16:36:24.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:36:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125267299913609551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X9IU9bPpSO",
+              "end": 107,
+              "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/1",
+              "media_key": "3_2125267198243680256",
+              "start": 84,
+              "url": "https://t.co/X9IU9bPpSO"
+            },
+            {
+              "display_url": "pic.x.com/X9IU9bPpSO",
+              "end": 107,
+              "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/2",
+              "media_key": "3_2125267230292328452",
+              "start": 84,
+              "url": "https://t.co/X9IU9bPpSO"
+            },
+            {
+              "display_url": "pic.x.com/X9IU9bPpSO",
+              "end": 107,
+              "expanded_url": "https://x.com/ashdieds/status/2125267299913609551/photo/3",
+              "media_key": "3_2125267259874754562",
+              "start": 84,
+              "url": "https://t.co/X9IU9bPpSO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125267299913609551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125267198243680256"
+          },
+          {
+            "media_key": "3_2125267230292328452"
+          },
+          {
+            "media_key": "3_2125267259874754562"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "=蚀蛊\n巨蟹intj | 自伤💊 | 双相 | 不稳定体\n求互fo互转交友 她非常萌。\n曾混迹各种圈子必有同好话题\n我很温良可爱私信开放欢迎随时骚扰\n晚上在线\n🚪52 https://t.co/X9IU9bPpSO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 餐劵欧弟妹你懂的 | 双相 | 求互转互fo欢迎 会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2125267299913609551",
+        "name": "蚀蛊（二代转世",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 152,
+          "like_count": 906,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 240
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

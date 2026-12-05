@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126009835078791655",
+    "created_at": "2026-11-26T17:46:58.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:46:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126009835078791655"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2094562446279426048",
+          "start": 3,
+          "username": "roTlqToRl0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126009835078791655",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4888
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125896532478304320",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @roTlqToRl0: 아 그냥 좀 다 죽고 지구 리셋하면 안돼요?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126009835078791655",
+        "created_at": "2026-11-26T17:46:58.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:46:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126009835078791655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2094562446279426048",
+              "start": 3,
+              "username": "roTlqToRl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126009835078791655",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4888
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125896532478304320",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @roTlqToRl0: 아 그냥 좀 다 죽고 지구 리셋하면 안돼요?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094562446279426048",
+        "conversation_id": "2125896532478304320",
+        "created_at": "2026-11-26T10:16:45.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T11:16:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125896532478304320"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125896532478304320",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 335,
+          "impression_count": 310839,
+          "like_count": 17209,
+          "quote_count": 311,
+          "reply_count": 43,
+          "retweet_count": 4888
+        },
+        "reply_settings": "everyone",
+        "text": "아 그냥 좀 다 죽고 지구 리셋하면 안돼요?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 全友好 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2126009835078791655",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 172,
+          "like_count": 940,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 259
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T23:09:46.000Z",
+        "description": "현실도피",
+        "id": "2094562446279426048",
+        "is_identity_verified": false,
+        "location": "개씹쌔끼",
+        "most_recent_tweet_id": "2125896532478304320",
+        "name": "개씹쌔끼",
+        "pinned_tweet_id": "2101695910673777125",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 476,
+          "following_count": 5,
+          "like_count": 2253,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 294
+        },
+        "url": "",
+        "username": "roTlqToRl0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

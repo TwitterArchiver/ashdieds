@@ -1,0 +1,434 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125005038506635264"
+      ],
+      "media_source_tweet_id": [
+        "2125005047302152372"
+      ]
+    },
+    "author_id": "2060627239654629376",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126008050515685818",
+    "created_at": "2026-11-26T17:39:53.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:39:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126008050515685818"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2125003447892357120",
+          "start": 3,
+          "username": "Lingiilin"
+        },
+        {
+          "end": 30,
+          "id": "2065698971063132160",
+          "start": 19,
+          "username": "linglinlll"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EN9rKwjFDY",
+          "end": 98,
+          "expanded_url": "https://x.com/Lingiilin/status/2125005047302152372/photo/1",
+          "media_key": "3_2125005038506635264",
+          "start": 75,
+          "url": "https://t.co/EN9rKwjFDY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126008050515685818",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125005038506635264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125005047302152372",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lingiilin: 很不幸的@linglinlll 已经不能与你在互动\n我是2.0巡回互关中。。 此帖抽5.2r 请帮我转转喵～谢谢你们啦 https://t.co/EN9rKwjFDY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125005038506635264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2I0uIacAAB4ef.jpg",
+        "width": 946
+      },
+      {
+        "height": 1014,
+        "media_key": "3_2125005037915234304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2I0r7aYAA_HGV.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125005038506635264"
+          ],
+          "media_source_tweet_id": [
+            "2125005047302152372"
+          ]
+        },
+        "author_id": "2060627239654629376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126008050515685818",
+        "created_at": "2026-11-26T17:39:53.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:39:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126008050515685818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2125003447892357120",
+              "start": 3,
+              "username": "Lingiilin"
+            },
+            {
+              "end": 30,
+              "id": "2065698971063132160",
+              "start": 19,
+              "username": "linglinlll"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EN9rKwjFDY",
+              "end": 98,
+              "expanded_url": "https://x.com/Lingiilin/status/2125005047302152372/photo/1",
+              "media_key": "3_2125005038506635264",
+              "start": 75,
+              "url": "https://t.co/EN9rKwjFDY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126008050515685818",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125005038506635264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125005047302152372",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lingiilin: 很不幸的@linglinlll 已经不能与你在互动\n我是2.0巡回互关中。。 此帖抽5.2r 请帮我转转喵～谢谢你们啦 https://t.co/EN9rKwjFDY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125005038506635264",
+            "3_2125005037915234304"
+          ]
+        },
+        "author_id": "2125003447892357120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125005047302152372",
+        "created_at": "2026-11-23T23:14:18.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T00:14:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125005047302152372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2065698971063132160",
+              "start": 4,
+              "username": "linglinlll"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EN9rKwjFDY",
+              "end": 83,
+              "expanded_url": "https://x.com/Lingiilin/status/2125005047302152372/photo/1",
+              "media_key": "3_2125005038506635264",
+              "start": 60,
+              "url": "https://t.co/EN9rKwjFDY"
+            },
+            {
+              "display_url": "pic.x.com/EN9rKwjFDY",
+              "end": 83,
+              "expanded_url": "https://x.com/Lingiilin/status/2125005047302152372/photo/2",
+              "media_key": "3_2125005037915234304",
+              "start": 60,
+              "url": "https://t.co/EN9rKwjFDY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125005047302152372",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125005038506635264"
+          },
+          {
+            "media_key": "3_2125005037915234304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3624,
+          "like_count": 60,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "很不幸的@linglinlll 已经不能与你在互动\n我是2.0巡回互关中。。 此帖抽5.2r 请帮我转转喵～谢谢你们啦 https://t.co/EN9rKwjFDY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2126008050515685818",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 169,
+          "like_count": 931,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 252
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-23T23:09:18.000Z",
+        "description": "11/cos 自残已戒od正在戒\n老公是茶呆鱼\n寻回互关中...\n大号@linglinlll\n不提倡药物滥用",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 35,
+                "username": "linglinlll"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linglin91997",
+                "end": 23,
+                "expanded_url": "https://ngl.link/linglin91997",
+                "start": 0,
+                "url": "https://t.co/Fvo3F5F6RZ"
+              }
+            ]
+          }
+        },
+        "id": "2125003447892357120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125961484241182800",
+        "name": "Linglin-泠2.0",
+        "pinned_tweet_id": "2125015135303655815",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125003447892357120/1795475844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125004008708616192/F9k-M85c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 146,
+          "like_count": 318,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 61
+        },
+        "url": "https://t.co/Fvo3F5F6RZ",
+        "username": "Lingiilin",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T07:33:49.000Z",
+        "description": "11年/💊/cos/🔪 /友跨/餐卷友好^-^\n我最爱的人@CDYlove527\n解答药物问题 提问私信即可\n防走丢：@Lingiilin\n本人不提倡药物滥用 所有药物均有处方仅医疗剂量非药物滥用 其余化学物质只是用来实验并非追求娱乐",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 29,
+                "username": "CDYlove527"
+              },
+              {
+                "end": 69,
+                "start": 59,
+                "username": "Lingiilin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linglin91997",
+                "end": 23,
+                "expanded_url": "https://ngl.link/linglin91997",
+                "start": 0,
+                "url": "https://t.co/5flv9BHn4y"
+              }
+            ]
+          }
+        },
+        "id": "2065698971063132160",
+        "is_identity_verified": false,
+        "location": "青少年灾难",
+        "most_recent_tweet_id": "2125958170497687645",
+        "name": "Linglin-泠",
+        "pinned_tweet_id": "2124318320036028440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065698971063132160/1786048783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082110357972156416/Xdhi2IsM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 972,
+          "following_count": 319,
+          "like_count": 4493,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 750
+        },
+        "url": "https://t.co/5flv9BHn4y",
+        "username": "linglinlll",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

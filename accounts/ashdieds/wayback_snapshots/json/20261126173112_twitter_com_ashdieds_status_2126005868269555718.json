@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126005868269555718",
+    "created_at": "2026-11-26T17:31:12.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:31:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126005868269555718"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105074650539515904",
+          "start": 3,
+          "username": "skullpawz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126005868269555718",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 502
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125643573982814328",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @skullpawz: people only care about ur mental health if ur pretty"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126005868269555718",
+        "created_at": "2026-11-26T17:31:12.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:31:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126005868269555718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105074650539515904",
+              "start": 3,
+              "username": "skullpawz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126005868269555718",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 502
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125643573982814328",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @skullpawz: people only care about ur mental health if ur pretty"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105074650539515904",
+        "conversation_id": "2125643573982814328",
+        "created_at": "2026-11-25T17:31:35.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:31:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125643573982814328"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125643573982814328",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 15921,
+          "like_count": 1820,
+          "quote_count": 21,
+          "reply_count": 25,
+          "retweet_count": 502
+        },
+        "reply_settings": "everyone",
+        "text": "people only care about ur mental health if ur pretty"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2126005868269555718",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 167,
+          "like_count": 929,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 251
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T23:19:57.000Z",
+        "description": "۫           ˖        ⳽ᖾᥱ   ノ   ᖾᥱɾ       𓂃      ᥲ⳽ρᑯ    𓏼   ࣪ \n    ♫       ۫        「     ʝ-ρᥙᥒƙ      ᥲᥒɠᥱꙆ     」 𓈒    🎸  ˖   ⊹",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cutezy.straw.page",
+                "end": 23,
+                "expanded_url": "http://cutezy.straw.page",
+                "start": 0,
+                "url": "https://t.co/TJLfvE0O3y"
+              }
+            ]
+          }
+        },
+        "id": "2105074650539515904",
+        "is_identity_verified": false,
+        "location": "ׅ        7𝑡𝑒𝑒𝑛      ᴗᴗ",
+        "most_recent_tweet_id": "2125798704577720718",
+        "name": "𝑹𝑨𝑰 ⛓️",
+        "pinned_tweet_id": "2116533244325757305",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105074650539515904/1793406593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116326758857203712/CrIeMvot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 913,
+          "like_count": 805,
+          "listed_count": 6,
+          "media_count": 12,
+          "tweet_count": 433
+        },
+        "url": "https://t.co/TJLfvE0O3y",
+        "username": "skullpawz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

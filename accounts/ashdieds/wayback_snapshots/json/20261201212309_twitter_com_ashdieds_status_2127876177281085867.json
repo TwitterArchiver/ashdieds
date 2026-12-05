@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2122691422482759849",
+    "created_at": "2026-12-01T21:23:09.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T22:23:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127876177281085867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2104131579874562048",
+          "start": 0,
+          "username": "Ikunzp67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127876177281085867",
+    "in_reply_to_user_id": "2104131579874562048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122691422482759849",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ikunzp67 互fo蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2122691348763729920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVQiQLbYAAMMG5.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2122691348788867072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVQiQRa8AAKpiT.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2122691422482759849",
+        "created_at": "2026-12-01T21:23:09.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T22:23:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127876177281085867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2104131579874562048",
+              "start": 0,
+              "username": "Ikunzp67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127876177281085867",
+        "in_reply_to_user_id": "2104131579874562048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122691422482759849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ikunzp67 互fo蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122691348763729920",
+            "3_2122691348788867072"
+          ]
+        },
+        "author_id": "2104131579874562048",
+        "conversation_id": "2122691422482759849",
+        "created_at": "2026-11-17T14:00:47.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:00:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122691422482759849"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7MOn7jdU2B",
+              "end": 123,
+              "expanded_url": "https://x.com/Ikunzp67/status/2122691422482759849/photo/1",
+              "media_key": "3_2122691348763729920",
+              "start": 100,
+              "url": "https://t.co/7MOn7jdU2B"
+            },
+            {
+              "display_url": "pic.x.com/7MOn7jdU2B",
+              "end": 123,
+              "expanded_url": "https://x.com/Ikunzp67/status/2122691422482759849/photo/2",
+              "media_key": "3_2122691348788867072",
+              "start": 100,
+              "url": "https://t.co/7MOn7jdU2B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122691422482759849",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122691348763729920"
+          },
+          {
+            "media_key": "3_2122691348788867072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5371,
+          "like_count": 92,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "自介\n\n＝霖厝\n这是转世号，上一个号被封了\n\n10年 | 重抑中焦 | 睡眠障碍\n\n自伤 | od（主烷胺） |  🚬\n\n欢迎互fo互转，扩列私信，我会查成分\n\n原生家庭好的健全逼和幸福逼纯三打钱扩 https://t.co/7MOn7jdU2B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 一切全友好 | 互转互fo欢迎~丨亚文化爱好者｜会查成分同类随意",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52纯绿",
+        "most_recent_tweet_id": "2127876177281085867",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 185,
+          "like_count": 1015,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-27T08:51:51.000Z",
+        "description": "＝霖厝（转世）\n善用拉黑，活跃于凌晨\n重抑中焦| 负能量 | 自伤 | od | ed\n且看且珍惜，说不定哪天就死了。\n欢迎互fo免🚪\n🚪18.88纯绿",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "watchpeopledie.tv",
+                "end": 23,
+                "expanded_url": "http://watchpeopledie.tv",
+                "start": 0,
+                "url": "https://t.co/fWoQ4YBJE5"
+              }
+            ]
+          }
+        },
+        "id": "2104131579874562048",
+        "is_identity_verified": false,
+        "location": "🚪18.88",
+        "most_recent_tweet_id": "2127874869014769792",
+        "name": "烷胺",
+        "pinned_tweet_id": "2122691422482759849",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104131579874562048/1795457689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122421607033602049/m9RFG7Xc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 185,
+          "like_count": 3597,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 887
+        },
+        "url": "https://t.co/fWoQ4YBJE5",
+        "username": "Ikunzp67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

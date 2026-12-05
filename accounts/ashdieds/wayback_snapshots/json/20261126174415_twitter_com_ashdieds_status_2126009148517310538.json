@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126009148517310538",
+    "created_at": "2026-11-26T17:44:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126009148517310538"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1688700942726615040",
+          "start": 3,
+          "username": "1hateumdff"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126009148517310538",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125417040035066077",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1hateumdff: 同类互转互fo(T ^ T)希望有更多oder和我一起玩！！50z开奖真的会抽哦🥹\n一等奖：一盒pr（52cny）\n二等奖：一盒玉米（25cny）\n三等奖：小红包（13.14cny）（8.88cny）（5.2cny）\n微卡成分 快来和我一起玩好不…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125417023211802624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7_hYwbkAAtMGf.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125417023224299520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7_hYzaQAA-Xt1.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126009148517310538",
+        "created_at": "2026-11-26T17:44:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126009148517310538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1688700942726615040",
+              "start": 3,
+              "username": "1hateumdff"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126009148517310538",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125417040035066077",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1hateumdff: 同类互转互fo(T ^ T)希望有更多oder和我一起玩！！50z开奖真的会抽哦🥹\n一等奖：一盒pr（52cny）\n二等奖：一盒玉米（25cny）\n三等奖：小红包（13.14cny）（8.88cny）（5.2cny）\n微卡成分 快来和我一起玩好不…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125417023211802624",
+            "3_2125417023224299520"
+          ]
+        },
+        "author_id": "1688700942726615040",
+        "conversation_id": "2125417040035066077",
+        "created_at": "2026-11-25T02:31:25.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:31:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125417040035066077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NvVMmny2H2",
+              "end": 150,
+              "expanded_url": "https://x.com/1hateumdff/status/2125417040035066077/photo/1",
+              "media_key": "3_2125417023211802624",
+              "start": 127,
+              "url": "https://t.co/NvVMmny2H2"
+            },
+            {
+              "display_url": "pic.x.com/NvVMmny2H2",
+              "end": 150,
+              "expanded_url": "https://x.com/1hateumdff/status/2125417040035066077/photo/2",
+              "media_key": "3_2125417023224299520",
+              "start": 127,
+              "url": "https://t.co/NvVMmny2H2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125417040035066077",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125417023211802624"
+          },
+          {
+            "media_key": "3_2125417023224299520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3887,
+          "like_count": 184,
+          "quote_count": 0,
+          "reply_count": 107,
+          "retweet_count": 131
+        },
+        "reply_settings": "everyone",
+        "text": "同类互转互fo(T ^ T)希望有更多oder和我一起玩！！50z开奖真的会抽哦🥹\n一等奖：一盒pr（52cny）\n二等奖：一盒玉米（25cny）\n三等奖：小红包（13.14cny）（8.88cny）（5.2cny）\n微卡成分 快来和我一起玩好不好TT https://t.co/NvVMmny2H2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 互转互fo欢迎~丨会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2126009148517310538",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 170,
+          "like_count": 938,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 255
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-07T23:57:49.000Z",
+        "description": "前世@1hateumdf 互fo微卡成分不爱回消息(;´༎ຶД༎ຶ`) INFJ｜oder｜重抑重焦｜#jiraitwt\n喜欢可爱的宝宝和我做好朋友🥺",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 60,
+                "start": 51,
+                "tag": "jiraitwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "1hateumdf"
+              }
+            ]
+          }
+        },
+        "id": "1688700942726615040",
+        "is_identity_verified": false,
+        "location": "*天堂*",
+        "most_recent_tweet_id": "2125968472043933720",
+        "name": "雨ちゃん",
+        "pinned_tweet_id": "2125417040035066077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688700942726615040/1795361092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124524463714906112/LAIWLPS-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 485,
+          "following_count": 219,
+          "like_count": 303,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 141
+        },
+        "url": "",
+        "username": "1hateumdff",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

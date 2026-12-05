@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2125267978367500362",
+    "created_at": "2026-11-24T16:39:06.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T17:39:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125267978367500362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1535654836464758784",
+          "start": 3,
+          "username": "literallymej"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125267978367500362",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3377
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124419169777070316",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @literallymej: “what have you achieved this year?”\n\n- didn’t kill myself\n- didn’t kill anybody\n- still fucking here"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2125267978367500362",
+        "created_at": "2026-11-24T16:39:06.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:39:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125267978367500362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1535654836464758784",
+              "start": 3,
+              "username": "literallymej"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125267978367500362",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3377
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124419169777070316",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @literallymej: “what have you achieved this year?”\n\n- didn’t kill myself\n- didn’t kill anybody\n- still fucking here"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1535654836464758784",
+        "conversation_id": "2124419169777070316",
+        "created_at": "2026-11-22T08:26:14.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:26:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124419169777070316"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124419169777070316",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 389,
+          "impression_count": 143349,
+          "like_count": 16312,
+          "quote_count": 44,
+          "reply_count": 17,
+          "retweet_count": 3377
+        },
+        "reply_settings": "everyone",
+        "text": "“what have you achieved this year?”\n\n- didn’t kill myself\n- didn’t kill anybody\n- still fucking here"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 餐劵欧弟妹你懂的 | 双相 | 求互转互fo欢迎 会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2125267978367500362",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 153,
+          "like_count": 916,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 245
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-11T16:07:29.000Z",
+        "description": "",
+        "id": "1535654836464758784",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125263153466351704",
+        "name": "j64th𓂀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535654836464758784/1787188012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094481389194276864/Eeh2UfEY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6100,
+          "following_count": 1941,
+          "like_count": 31297,
+          "listed_count": 8,
+          "media_count": 348,
+          "tweet_count": 2184
+        },
+        "url": "",
+        "username": "literallymej",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

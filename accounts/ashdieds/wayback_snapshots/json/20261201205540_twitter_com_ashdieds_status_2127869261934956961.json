@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2127869261934956961",
+    "created_at": "2026-12-01T20:55:40.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T21:55:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127869261934956961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1717787705881546752",
+          "start": 3,
+          "username": "SumishiroMossee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127869261934956961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127671830588854273",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @SumishiroMossee: 哇居然又是500帖又是30fo（？）搞个12月第一杯奶茶小抽奖吧ദ്ദി˶˃ ᵕ ˂ )✧\n一等奖：任意奶茶或折现28.88\n二等奖：想不出来了直接折现18.88，或者20内随意报销\n三等奖：8.88\nfo+赞+评论参与哇——"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2127869261934956961",
+        "created_at": "2026-12-01T20:55:40.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T21:55:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127869261934956961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1717787705881546752",
+              "start": 3,
+              "username": "SumishiroMossee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127869261934956961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127671830588854273",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @SumishiroMossee: 哇居然又是500帖又是30fo（？）搞个12月第一杯奶茶小抽奖吧ദ്ദി˶˃ ᵕ ˂ )✧\n一等奖：任意奶茶或折现28.88\n二等奖：想不出来了直接折现18.88，或者20内随意报销\n三等奖：8.88\nfo+赞+评论参与哇——"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1717787705881546752",
+        "conversation_id": "2127671830588854273",
+        "created_at": "2026-12-01T07:51:09.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127671830588854273"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127671830588854273",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 935,
+          "like_count": 36,
+          "quote_count": 1,
+          "reply_count": 29,
+          "retweet_count": 14
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "哇居然又是500帖又是30fo（？）搞个12月第一杯奶茶小抽奖吧ദ്ദി˶˃ ᵕ ˂ )✧\n一等奖：任意奶茶或折现28.88\n二等奖：想不出来了直接折现18.88，或者20内随意报销\n三等奖：8.88\nfo+赞+评论参与哇——"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 🔪 💊| 双相抑焦 | 一切全友好 | 互转互fo欢迎~丨亚文化爱好者｜会查成分同类随意",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52/88/152/520",
+        "most_recent_tweet_id": "2127869261934956961",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 181,
+          "like_count": 1004,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 277
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-27T06:18:24.000Z",
+        "description": "骂同事骂老板专用号，日常碎碎念，很无趣的一个人",
+        "id": "1717787705881546752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127804562165928067",
+        "name": "墨素",
+        "pinned_tweet_id": "2127590508558209131",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1717787705881546752/1785826707",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084534402772832256/UtBRleHy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 54,
+          "like_count": 610,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 569
+        },
+        "url": "",
+        "username": "SumishiroMossee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

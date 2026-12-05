@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2126003216538304847",
+    "created_at": "2026-11-26T17:20:40.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:20:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126003216538304847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2028572593503252480",
+          "start": 3,
+          "username": "Might120629"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126003216538304847",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124826967350604008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Might120629: 自介\n=稜鏡夢/夢夢 0305 infp-t \n交友dd 互fo聊天💬 此女很溫良\n🤍量產｜日系女子 ｜二棒｜od 自傷\n🩶慢熱 /低精力/好說話/喜歡許多女寶\n🗑️沒有邊界 不尊重人\n歡迎大家來找我聊天ㅋㅋㅋ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2126003216538304847",
+        "created_at": "2026-11-26T17:20:40.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:20:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126003216538304847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2028572593503252480",
+              "start": 3,
+              "username": "Might120629"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126003216538304847",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124826967350604008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Might120629: 自介\n=稜鏡夢/夢夢 0305 infp-t \n交友dd 互fo聊天💬 此女很溫良\n🤍量產｜日系女子 ｜二棒｜od 自傷\n🩶慢熱 /低精力/好說話/喜歡許多女寶\n🗑️沒有邊界 不尊重人\n歡迎大家來找我聊天ㅋㅋㅋ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2028572593503252480",
+        "conversation_id": "2124826967350604008",
+        "created_at": "2026-11-23T11:26:41.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:26:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124826967350604008"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124826967350604008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 364,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "自介\n=稜鏡夢/夢夢 0305 infp-t \n交友dd 互fo聊天💬 此女很溫良\n🤍量產｜日系女子 ｜二棒｜od 自傷\n🩶慢熱 /低精力/好說話/喜歡許多女寶\n🗑️沒有邊界 不尊重人\n歡迎大家來找我聊天ㅋㅋㅋ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊 | 餐劵欧弟妹你懂的 | 双相 | 求互转互fo欢迎 会查成分",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2126003216538304847",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062173713458712576/P5uLTgwK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 155,
+          "like_count": 914,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-02T20:46:20.000Z",
+        "description": "🤍生理女 /INFP  慢熱 來和我交朋友互fo好嗎我很溫良",
+        "id": "2028572593503252480",
+        "is_identity_verified": false,
+        "location": " =᳐⩌ ˰ ⩌=᳐",
+        "most_recent_tweet_id": "2125991937148899642",
+        "name": "プリ夢",
+        "pinned_tweet_id": "2124826967350604008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028572593503252480/1795514155",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028572700281839616/j3t5rot7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 150,
+          "like_count": 1171,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "Might120629",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

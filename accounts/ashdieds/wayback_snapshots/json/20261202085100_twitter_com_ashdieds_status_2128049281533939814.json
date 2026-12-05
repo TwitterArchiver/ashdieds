@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128010514232135680"
+      ],
+      "media_source_tweet_id": [
+        "2128010520959828259"
+      ]
+    },
+    "author_id": "2060627239654629376",
+    "conversation_id": "2128049281533939814",
+    "created_at": "2026-12-02T08:51:00.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T09:51:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128049281533939814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1538535836148715520",
+          "start": 3,
+          "username": "jinghua77765851"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KE629RMFQv",
+          "end": 130,
+          "expanded_url": "https://x.com/jinghua77765851/status/2128010520959828259/photo/1",
+          "media_key": "3_2128010514232135680",
+          "start": 107,
+          "url": "https://t.co/KE629RMFQv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128049281533939814",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128010514232135680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128010520959828259",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jinghua77765851: 400fo啦好开心！搞个小抽奖金额不多因为实在没米了，转评关参与，一周之内开\n一等奖两盒愈美（折现56r）\n二等奖20r或两板绿普\n三等奖5r×3\n只抽主页有💊成分的宝宝 https://t.co/KE629RMFQv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2128010514232135680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYg2SbsaUAAGoZi.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128010514232135680"
+          ],
+          "media_source_tweet_id": [
+            "2128010520959828259"
+          ]
+        },
+        "author_id": "2060627239654629376",
+        "conversation_id": "2128049281533939814",
+        "created_at": "2026-12-02T08:51:00.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T09:51:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128049281533939814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1538535836148715520",
+              "start": 3,
+              "username": "jinghua77765851"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KE629RMFQv",
+              "end": 130,
+              "expanded_url": "https://x.com/jinghua77765851/status/2128010520959828259/photo/1",
+              "media_key": "3_2128010514232135680",
+              "start": 107,
+              "url": "https://t.co/KE629RMFQv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128049281533939814",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128010514232135680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128010520959828259",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jinghua77765851: 400fo啦好开心！搞个小抽奖金额不多因为实在没米了，转评关参与，一周之内开\n一等奖两盒愈美（折现56r）\n二等奖20r或两板绿普\n三等奖5r×3\n只抽主页有💊成分的宝宝 https://t.co/KE629RMFQv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128010514232135680"
+          ]
+        },
+        "author_id": "1538535836148715520",
+        "conversation_id": "2128010520959828259",
+        "created_at": "2026-12-02T06:16:59.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128010520959828259"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KE629RMFQv",
+              "end": 109,
+              "expanded_url": "https://x.com/jinghua77765851/status/2128010520959828259/photo/1",
+              "media_key": "3_2128010514232135680",
+              "start": 86,
+              "url": "https://t.co/KE629RMFQv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128010520959828259",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128010514232135680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 514,
+          "like_count": 37,
+          "quote_count": 1,
+          "reply_count": 34,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "400fo啦好开心！搞个小抽奖金额不多因为实在没米了，转评关参与，一周之内开\n一等奖两盒愈美（折现56r）\n二等奖20r或两板绿普\n三等奖5r×3\n只抽主页有💊成分的宝宝 https://t.co/KE629RMFQv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "=蚀蛊\n🔪 💊| 双相障碍抑焦 | 一切全友好 | 互转互fo欢迎~丨亚文化｜会查成分同类随意\n说话习惯带句号…只是习惯而已呐",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂咪~🚪52纯绿",
+        "most_recent_tweet_id": "2128049281533939814",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127881064681177088/BOf5dY8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 191,
+          "like_count": 1032,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T14:55:11.000Z",
+        "description": "同类请大胆直fo\n被制裁中回复不了评论😭",
+        "id": "1538535836148715520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128015187240530034",
+        "name": "鏡花水中月",
+        "pinned_tweet_id": "2126693554508665089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538535836148715520/1795485535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125109920857223168/VdTLlIjG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 432,
+          "following_count": 366,
+          "like_count": 606,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 427
+        },
+        "url": "",
+        "username": "jinghua77765851",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
