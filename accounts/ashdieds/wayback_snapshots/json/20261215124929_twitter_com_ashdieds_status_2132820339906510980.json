@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2132820339906510980",
+    "created_at": "2026-12-15T12:49:29.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:49:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132820339906510980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1694993617981411328",
+          "start": 3,
+          "username": "leftunsents"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132820339906510980",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 593
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132545727842660355",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @leftunsents: growing up suicidal is kinda weird cause I didn't think I'd still be alive right now so I don't know what I'm supposed to…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2132820339906510980",
+        "created_at": "2026-12-15T12:49:29.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132820339906510980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1694993617981411328",
+              "start": 3,
+              "username": "leftunsents"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132820339906510980",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 593
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132545727842660355",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @leftunsents: growing up suicidal is kinda weird cause I didn't think I'd still be alive right now so I don't know what I'm supposed to…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1694993617981411328",
+        "conversation_id": "2132545727842660355",
+        "created_at": "2026-12-14T18:38:16.000Z",
+        "display_text_range": [
+          0,
+          201
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T19:38:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132545727842660355"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132545727842660355",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 29545,
+          "like_count": 2592,
+          "quote_count": 15,
+          "reply_count": 19,
+          "retweet_count": 593
+        },
+        "reply_settings": "everyone",
+        "text": "growing up suicidal is kinda weird cause I didn't think I'd still be alive right now so I don't know what I'm supposed to do with my life or where I'm going because I never planned on being here for it"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "我每根被毁坏的神经末梢",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂 🚪52纯绿",
+        "most_recent_tweet_id": "2132820339906510980",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127881064681177088/BOf5dY8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 199,
+          "like_count": 1048,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 310
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-25T08:42:59.000Z",
+        "description": "the notes app was full - message sent",
+        "id": "1694993617981411328",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2132550316919054803",
+        "name": "🦋",
+        "pinned_tweet_id": "2132545727842660355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1694993617981411328/1763806654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039779695332315136/dbiL1Cq3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5753,
+          "following_count": 466,
+          "like_count": 39480,
+          "listed_count": 12,
+          "media_count": 60,
+          "tweet_count": 16727
+        },
+        "url": "",
+        "username": "leftunsents",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

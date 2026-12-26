@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2132624847310385386",
+    "created_at": "2026-12-15T12:47:19.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:47:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132819793711624212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2112436601225895936",
+          "start": 0,
+          "username": "lincatglow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132819793711624212",
+    "in_reply_to_user_id": "2112436601225895936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132624847310385386",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lincatglow 这个让我头好晕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2132624847310385386",
+        "created_at": "2026-12-15T12:47:19.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:47:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132819793711624212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2112436601225895936",
+              "start": 0,
+              "username": "lincatglow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132819793711624212",
+        "in_reply_to_user_id": "2112436601225895936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132624847310385386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lincatglow 这个让我头好晕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112436601225895936",
+        "conversation_id": "2132624847310385386",
+        "created_at": "2026-12-14T23:52:40.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T00:52:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132624847310385386"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132624847310385386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 2551,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "感觉好像很少看到有人吃盐酸托鲁地文拉法辛缓释片？这是一种相对较新的抗抑郁药，属于SNDRI类，同时作用于5-HT,NE和DA三种神经递质再摄取.\n然后它是2022年的新药，比常见的SSRI和SNRI，多了对多巴胺系统的作用\n我自己也在吃，感觉对精力和情绪状态有一些好转？通宵都不累/好像必须要镇静效果药物睡觉。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "我每根被毁坏的神经末梢",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂 🚪52纯绿",
+        "most_recent_tweet_id": "2132819793711624212",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127881064681177088/BOf5dY8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 199,
+          "like_count": 1040,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 307
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T06:54:52.000Z",
+        "description": "transfem(hrt 2022)🤍ed/bpd\\164cm37kg.\n读者\\知识欣赏\\好奇心强烈\\兼爱非攻\\喜欢纯粹的人(无关善恶)\\喜欢关爱我的人\\喜欢拥抱.\n情绪敏感.判断偏理性\\共情能力强.表达能力差\\生活技能Max.不擅长照顾自己.\n泛性恋\\sub.\n讨厌争论\\会屏蔽频繁发布争论信息的账号.",
+        "id": "2112436601225895936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132807357222776856",
+        "name": "乌羽",
+        "pinned_tweet_id": "2129249927091868100",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112436601225895936/1796586110",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130499225813123072/KiVa_bpr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 637,
+          "following_count": 1366,
+          "like_count": 3445,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 314
+        },
+        "url": "",
+        "username": "lincatglow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

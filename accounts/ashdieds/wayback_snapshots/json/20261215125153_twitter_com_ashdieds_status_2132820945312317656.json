@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2060627239654629376",
+    "conversation_id": "2132820945312317656",
+    "created_at": "2026-12-15T12:51:53.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:51:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132820945312317656"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2069193298317647872",
+          "start": 3,
+          "username": "laycura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132820945312317656",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23334
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132224830200009103",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @laycura: motivos pelos quais eu não posso ter uma arma: \n1- eu usaria \n2- em mim"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060627239654629376",
+        "conversation_id": "2132820945312317656",
+        "created_at": "2026-12-15T12:51:53.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:51:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132820945312317656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2069193298317647872",
+              "start": 3,
+              "username": "laycura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132820945312317656",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23334
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132224830200009103",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @laycura: motivos pelos quais eu não posso ter uma arma: \n1- eu usaria \n2- em mim"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069193298317647872",
+        "conversation_id": "2132224830200009103",
+        "created_at": "2026-12-13T21:23:08.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T22:23:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132224830200009103"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132224830200009103",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1166,
+          "impression_count": 439982,
+          "like_count": 76230,
+          "quote_count": 152,
+          "reply_count": 47,
+          "retweet_count": 23334
+        },
+        "reply_settings": "everyone",
+        "text": "motivos pelos quais eu não posso ter uma arma: \n1- eu usaria \n2- em mim"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T07:41:15.000Z",
+        "description": "我每根被毁坏的神经末梢",
+        "id": "2060627239654629376",
+        "is_identity_verified": false,
+        "location": "爱我请投喂 🚪52纯绿",
+        "most_recent_tweet_id": "2132820945312317656",
+        "name": "蚀蛊（二代转世",
+        "pinned_tweet_id": "2125267299913609551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060627239654629376/1780127886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127881064681177088/BOf5dY8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 199,
+          "like_count": 1050,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "ashdieds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T22:59:26.000Z",
+        "description": "corvinal | chalé 03\n \n alma de oceano, mente de universo.",
+        "id": "2069193298317647872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132818002626126042",
+        "name": "lay!",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069193298317647872/1797093898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131791380011773952/kWq0enjq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 127,
+          "like_count": 1907,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "laycura",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
